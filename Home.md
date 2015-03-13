@@ -1,11 +1,11 @@
-# Astrogears MVC
+# Astrogears Durandal
 ## Introduction
 ### What this is
 This is primarily a personal project that I use for my hobby of studying astrology.  Given the various aspects in astrology, especially the minor aspects that haven't been studied in as great a detail (like Septiles, Biseptiles, Deciles, etc), it can be pretty easy to miss something.
 
 I generally use this to help me look at natal (birth) chart aspects, as well as transits, synastry charts (comparing charts between two people or entities (companies, countries, etc.)), Solar Returns, etc.
 
-This incarnation of my Astrogears web application is in MVC5, and makes extensive use of jQuery for some of its functionality.  The bootstrap CSS class setup isn't perfected yet but is on my list of things to do.
+This incarnation of my Astrogears web application is in Durandal on top of MVC and Knockout.JS, and makes extensive use of jQuery for some of its functionality.  The bootstrap CSS class setup isn't perfected yet but is on my list of things to do.
 
 ### Note:
 I haven't shared the data structure yet, which is intended for use on SQL Server.  Bear with me.
